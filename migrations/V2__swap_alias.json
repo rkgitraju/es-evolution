@@ -1,0 +1,6 @@
+{
+  "actions": [
+    { "remove": { "index": "products-v1", "alias": "products" } },
+    { "add":    { "index": "products-v2", "alias": "products" } }
+  ]
+}

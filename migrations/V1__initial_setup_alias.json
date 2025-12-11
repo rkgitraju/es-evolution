@@ -1,0 +1,5 @@
+{
+  "actions": [
+    { "add": { "index": "products-v1", "alias": "products" } }
+  ]
+}
